@@ -1,0 +1,13 @@
+variable "vpc_cidr_block" {}
+variable "vpc_tag" {}
+variable "subnet_cidr_block" {}
+variable "subnet_tag" {}
+variable "subnet_az" {}
+variable "igw_tag" {}
+variable "rt_cidr_block" {}
+variable "rt_tag" {}
+variable "sg_name" {}
+variable "instance_type" {}
+variable "ec2_az" {}
+variable "key" {}
+variable "ec2_tag" {}
