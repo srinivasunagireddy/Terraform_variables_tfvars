@@ -111,7 +111,7 @@ resource "aws_instance" "Prod_1" {
   availability_zone           = var.ec2_az
   key_name                    = var.key
   subnet_id                   = aws_subnet.Public_Subnet_Terra.id
-  vpc_security_group_ids      = ["aws_security_group.Security_Terr.id"]
+  vpc_security_group_ids      = [aws_security_group.Security_Terra.id]
 
   tags = {
     Name       = var.ec2_tag
